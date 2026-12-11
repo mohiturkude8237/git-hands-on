@@ -12,6 +12,7 @@ pipeline{
             steps{
                 sh 'cp index.html /var/www/html/'
                 echo 'index file updated'
+                sh 'cp style.css /var/www/html'
             }
         }
 
